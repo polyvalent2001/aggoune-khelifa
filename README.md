@@ -1,9 +1,9 @@
-AGGOUNE KHELIFA  BPJEPS AAN 2026   CFFMNS 
+ Bonjour, futurs MNS 
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Piscine 3D · BPJEPS AAN</title>
+<title>AGGOUNE KHELIFA  BPJEPS AAN 2026   CFFMNS </title>
 <style>
 :root{--bg:#0e0a16;--card:#1b1429;--m:#a66cff;--j:#ffd23f;--r:#ff5470;--t:#f4efff;--s:#b9aed0}
 *{box-sizing:border-box;margin:0;padding:0}
