@@ -38,7 +38,7 @@ summary{cursor:pointer;font-weight:700;color:var(--j)}details{margin-bottom:10px
 </style>
 </head>
 <body>
-<h1>🏊 Piscine 3D · BPJEPS AAN</h1>
+<h1>🏊AGGOUNE KHELIFA  BPJEPS AAN 2026   CFFMNS </h1>
 <nav id="nav"></nav>
 
 <section id="s0">
